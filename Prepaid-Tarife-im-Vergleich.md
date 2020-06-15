@@ -20,4 +20,10 @@ die Prepaid-Karte für das Handy ist zum Synonym für günstige Mobilfunktarife 
 
 [<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592227817/06-blogs-v1/02-living/communication/004_zqeiqb.jpg">](https://cutt.ly/XyXJxGT)	
 
+**5. Telekom**
+
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592228386/06-blogs-v1/02-living/communication/005_sspp3j.jpg">](https://cutt.ly/hyXJbva)	
+
+
+
 
