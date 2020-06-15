@@ -18,6 +18,6 @@ die Prepaid-Karte für das Handy ist zum Synonym für günstige Mobilfunktarife 
 
 **4. Blau**
 
-[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592227703/06-blogs-v1/02-living/communication/004_d6oslg.jpg">](https://cutt.ly/XyXJxGT)	
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592227817/06-blogs-v1/02-living/communication/004_zqeiqb.jpg">](https://cutt.ly/XyXJxGT)	
 
 
