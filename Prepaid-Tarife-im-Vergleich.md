@@ -15,3 +15,9 @@ die Prepaid-Karte für das Handy ist zum Synonym für günstige Mobilfunktarife 
 **3. media market**
 
 [<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592227590/06-blogs-v1/02-living/communication/003_sgjjcl.jpg">](https://cutt.ly/aukD184)	
+
+**4. Blau**
+
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592227703/06-blogs-v1/02-living/communication/004_d6oslg.jpg">](https://cutt.ly/XyXJxGT)	
+
+
