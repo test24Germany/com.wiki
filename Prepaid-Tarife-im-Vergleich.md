@@ -3,6 +3,15 @@ die Prepaid-Karte für das Handy ist zum Synonym für günstige Mobilfunktarife 
 
 ***
 
-**1. Vodafone prepaid**
+**1. Vodafone**
 
 [<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592224261/06-blogs-v1/02-living/communication/001_mybt1z.jpg">](http://aklam.io/qQW9Cm)	
+
+**2. Klarmobil**
+
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592226264/06-blogs-v1/02-living/communication/002_fw9dis.jpg">](https://cutt.ly/lyLZGXF)	
+
+
+**3. media market**
+
+
