@@ -3,4 +3,4 @@ die Prepaid-Karte für das Handy ist zum Synonym für günstige Mobilfunktarife 
 
 ***
 
-[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592223811/06-blogs-v1/02-living/communication/001_dtyoa9.jpg">](http://aklam.io/qQW9Cm)	
+[<img src="https://res.cloudinary.com/duqfept91/image/upload/v1592224261/06-blogs-v1/02-living/communication/001_mybt1z.jpg">](http://aklam.io/qQW9Cm)	
